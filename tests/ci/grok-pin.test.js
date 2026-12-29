@@ -171,6 +171,8 @@ if (process.platform !== 'win32') {
       try {
         const signingKey = path.join(fixture.root, '.git', 'release-signing-key');
         execFileSync('ssh-keygen', ['-q', '-t', 'ed25519', '-N', '', '-f', signingKey]);
+        fs.chmodSync(signingKey, 0o600);
+        assert.strictEqual(fs.statSync(signingKey).mode & 0o777, 0o600);
         const allowedSigners = path.join(fixture.root, '.git', 'allowed-signers');
         fs.writeFileSync(allowedSigners,
           `ecc-test@example.invalid ${fs.readFileSync(`${signingKey}.pub`, 'utf8')}`);

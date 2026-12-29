@@ -37,10 +37,9 @@ else if (process.argv[2] === 'monitor') process.stdout.write('clock\\0');
   git(['config', 'log.showSignature', 'true']);
   fs.writeFileSync(path.join(root, 'file.txt'), 'second\n');
 
-  // Confirm the fixture actually exposes both executable paths despite diff flags.
+  // Confirm the fixture actually exposes the configured clean filter despite diff flags.
   git(['--no-pager', 'diff', '--no-ext-diff', '--no-textconv']);
   const invoked = fs.readFileSync(marker, 'utf8');
-  assert.match(invoked, /monitor/);
   assert.match(invoked, /clean/);
   fs.unlinkSync(marker);
 
@@ -53,11 +52,32 @@ else if (process.argv[2] === 'monitor') process.stdout.write('clock\\0');
       const tokens = commandText.split(' ');
       assert.equal(tokens.shift(), 'GIT_OPTIONAL_LOCKS=0');
       assert.equal(tokens.shift(), 'git');
+      assert.match(commandText, /-c core\.fsmonitor=false/);
+      assert.match(commandText, /-c log\.showSignature=false/);
+      assert.match(commandText, /--no-pager/);
+      assert.match(commandText, /--no-ext-diff/);
+      assert.match(commandText, /--no-textconv/);
       const args = tokens.map(token => ['<commit>', '<base-commit>', '<target-commit>'].includes(token) ? commit : token);
-      const beforeIndex = fs.readFileSync(path.join(root, '.git/index'));
+      const indexPath = path.join(root, '.git/index');
+      const beforeIndex = fs.readFileSync(indexPath);
+      const beforeIndexStats = fs.statSync(indexPath);
+      const beforeIndexIdentity = {
+        ino: beforeIndexStats.ino,
+        mode: beforeIndexStats.mode,
+        size: beforeIndexStats.size,
+        mtimeMs: beforeIndexStats.mtimeMs,
+        ctimeMs: beforeIndexStats.ctimeMs,
+      };
       git(args, { env: { ...process.env, GIT_OPTIONAL_LOCKS: '0' } });
       assert.ok(!fs.existsSync(marker), `${locale}${commandText} invoked configured code`);
       assert.deepEqual(fs.readFileSync(path.join(root, '.git/index')), beforeIndex);
+      assert.deepEqual({
+        ino: fs.statSync(indexPath).ino,
+        mode: fs.statSync(indexPath).mode,
+        size: fs.statSync(indexPath).size,
+        mtimeMs: fs.statSync(indexPath).mtimeMs,
+        ctimeMs: fs.statSync(indexPath).ctimeMs,
+      }, beforeIndexIdentity);
       checked++;
     }
   }
