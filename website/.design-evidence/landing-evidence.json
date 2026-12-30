@@ -1,0 +1,71 @@
+{
+  "contract": "ECC Bengali product landing page: explain the engineering workflow, show toolkit scale, and guide visitors to installation. Editorial paper/ink palette, accessible landmarks, responsive CSS, locally-served Bengali font, and static content. Tested at 320–1440 px widths in production Chromium.",
+  "targetViewports": [
+    "320x780",
+    "390x844",
+    "768x1024",
+    "1024x900",
+    "1440x900"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Inspected Bengali text rendering, document language, single h1, labeled navigation, named links, section anchors, text contrast, visible keyboard focus, reduced-motion preference, CSP nonces, and browser errors in Chromium."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Measured document width at 320x780, 390x844, 768x1024, 1024x900, and 1440x900; confirmed no horizontal overflow and verified the install CTA scrolls to its target."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "not-applicable",
+      "reason": "The page is static and fetches no content; there is no asynchronous loading state."
+    },
+    "empty": {
+      "status": "not-applicable",
+      "reason": "The page has no user-generated or fetched collection that can be empty."
+    },
+    "error": {
+      "status": "not-applicable",
+      "reason": "The page makes no API or form requests; installation is an external command shown as text."
+    },
+    "partial": {
+      "status": "not-applicable",
+      "reason": "All page sections are static and rendered together; no partial data state exists."
+    },
+    "success": {
+      "status": "not-applicable",
+      "reason": "The page does not submit actions or mutate data; its primary action navigates to the install instructions."
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "The page requests no browser, account, or device permissions."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "320x780",
+      "artifact": "320x780.png",
+      "observation": "Rendered at 320x780; document width 320px, Bengali document language, 9/9 CSP nonce-protected scripts."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "390x844.png",
+      "observation": "Rendered at 390x844; document width 390px, Bengali document language, 9/9 CSP nonce-protected scripts."
+    },
+    {
+      "viewport": "768x1024",
+      "artifact": "768x1024.png",
+      "observation": "Rendered at 768x1024; document width 768px, Bengali document language, 9/9 CSP nonce-protected scripts."
+    },
+    {
+      "viewport": "1024x900",
+      "artifact": "1024x900.png",
+      "observation": "Rendered at 1024x900; document width 1024px, Bengali document language, 9/9 CSP nonce-protected scripts."
+    },
+    {
+      "viewport": "1440x900",
+      "artifact": "1440x900.png",
+      "observation": "Rendered at 1440x900; document width 1440px, Bengali document language, 9/9 CSP nonce-protected scripts."
+    }
+  ]
+}
