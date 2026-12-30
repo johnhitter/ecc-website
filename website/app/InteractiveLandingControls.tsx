@@ -122,7 +122,7 @@ const explorerResources = [
       en: 'Provides patterns for React and Next.js UI, state, and performance.',
     },
     keywords: 'frontend react next.js ui',
-    href: 'https://github.com/affaan-m/ECC/blob/main/.github/skills/frontend-patterns/SKILL.md',
+    href: 'https://github.com/affaan-m/ECC/blob/main/skills/frontend-patterns/SKILL.md',
   },
   {
     name: 'git-workflow',
@@ -132,7 +132,7 @@ const explorerResources = [
       en: 'Guides branches, commits, merges, and collaborative Git workflows.',
     },
     keywords: 'git branch commit merge',
-    href: 'https://github.com/affaan-m/ECC/blob/main/.github/skills/git-workflow/SKILL.md',
+    href: 'https://github.com/affaan-m/ECC/blob/main/skills/git-workflow/SKILL.md',
   },
 ] satisfies ExplorerResource[]
 
