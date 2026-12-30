@@ -42,7 +42,7 @@ const explorerResources = [
       en: 'Breaks complex work into steps and creates an implementation plan.',
     },
     keywords: 'planning plan',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/planner.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/planner.md',
   },
   {
     name: 'architect',
@@ -52,7 +52,7 @@ const explorerResources = [
       en: 'Guides system design, scalability, and technical decisions.',
     },
     keywords: 'architecture design',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/architect.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/architect.md',
   },
   {
     name: 'security-reviewer',
@@ -62,7 +62,7 @@ const explorerResources = [
       en: 'Finds security risks and common vulnerabilities in code.',
     },
     keywords: 'security vulnerability OWASP',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/security-reviewer.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/security-reviewer.md',
   },
   {
     name: 'tdd-guide',
@@ -72,7 +72,7 @@ const explorerResources = [
       en: 'Guides the test-first red-green-refactor cycle.',
     },
     keywords: 'test testing TDD red green',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/tdd-guide.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/tdd-guide.md',
   },
   {
     name: 'build-error-resolver',
@@ -82,7 +82,7 @@ const explorerResources = [
       en: 'Resolves build and TypeScript errors with focused changes.',
     },
     keywords: 'build error typescript',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/build-error-resolver.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/build-error-resolver.md',
   },
   {
     name: 'code-reviewer',
@@ -92,7 +92,7 @@ const explorerResources = [
       en: 'Reviews code quality, maintainability, and regressions.',
     },
     keywords: 'review code quality regression',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/code-reviewer.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/code-reviewer.md',
   },
   {
     name: 'e2e-runner',
@@ -102,7 +102,7 @@ const explorerResources = [
       en: 'Tests complete end-to-end user journeys.',
     },
     keywords: 'test testing e2e browser',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/e2e-runner.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/e2e-runner.md',
   },
   {
     name: 'doc-updater',
@@ -112,7 +112,7 @@ const explorerResources = [
       en: 'Keeps READMEs, guides, and codemaps aligned with the code.',
     },
     keywords: 'docs documentation codemap',
-    href: 'https://github.com/affaan-m/ECC/blob/main/agents/doc-updater.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/agents/doc-updater.md',
   },
   {
     name: 'frontend-patterns',
@@ -122,7 +122,7 @@ const explorerResources = [
       en: 'Provides patterns for React and Next.js UI, state, and performance.',
     },
     keywords: 'frontend react next.js ui',
-    href: 'https://github.com/affaan-m/ECC/blob/main/skills/frontend-patterns/SKILL.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/skills/frontend-patterns/SKILL.md',
   },
   {
     name: 'git-workflow',
@@ -132,7 +132,7 @@ const explorerResources = [
       en: 'Guides branches, commits, merges, and collaborative Git workflows.',
     },
     keywords: 'git branch commit merge',
-    href: 'https://github.com/affaan-m/ECC/blob/main/skills/git-workflow/SKILL.md',
+    href: 'https://github.com/johnhitter/ecc-website/blob/main/skills/git-workflow/SKILL.md',
   },
 ] satisfies ExplorerResource[]
 

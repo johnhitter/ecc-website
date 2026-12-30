@@ -165,7 +165,7 @@ export default function LandingPage() {
             <p className="hero-description">{copy.hero.description}</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#install">{copy.hero.installAction} <span aria-hidden="true">↗</span></a>
-              <a className="text-link" href="https://github.com/affaan-m/ECC">{copy.hero.githubAction} <span aria-hidden="true">↗</span></a>
+              <a className="text-link" href="https://github.com/johnhitter/ecc-website">{copy.hero.githubAction} <span aria-hidden="true">↗</span></a>
             </div>
             <p className="hero-note"><span aria-hidden="true">✳</span> {copy.hero.note}</p>
           </div>
@@ -267,7 +267,7 @@ export default function LandingPage() {
           <span>everything<br />claude code</span>
         </a>
         <p>{copy.footer.tagline} <span>{copy.footer.license}</span></p>
-        <a className="footer-github" href="https://github.com/affaan-m/ECC">{copy.footer.github} <span aria-hidden="true">↗</span></a>
+        <a className="footer-github" href="https://github.com/johnhitter/ecc-website">{copy.footer.github} <span aria-hidden="true">↗</span></a>
       </footer>
     </>
   )
