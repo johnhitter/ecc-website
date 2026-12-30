@@ -37,6 +37,14 @@ jobs:
         run: npm ci
         working-directory: website
 
+      - name: Test website interactions
+        run: npm test
+        working-directory: website
+
+      - name: Lint website
+        run: npm run lint
+        working-directory: website
+
       - name: Typecheck website
         run: npm run typecheck
         working-directory: website

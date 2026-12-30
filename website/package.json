@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
+    "lint": "eslint .",
     "start": "next start --hostname 0.0.0.0",
+    "test": "node ../tests/website-landing-page.test.js",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -17,6 +19,8 @@
     "@types/node": "^22.14.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "eslint": "10.15.0",
+    "eslint-config-next": "16.5.3",
     "typescript": "^5.8.3"
   }
 }

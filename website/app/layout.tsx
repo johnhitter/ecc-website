@@ -10,9 +10,48 @@ const notoSansBengali = Noto_Sans_Bengali({
 })
 
 export const metadata: Metadata = {
-  title: 'ECC — কোডের চারপাশের ইঞ্জিনিয়ারিং সিস্টেম',
+  metadataBase: new URL('https://ecc.tools'),
+  title: 'ECC — AI Coding Toolkit for Claude Code',
   description:
-    'Claude Code-এর জন্য production-ready open-source engineering toolkit। পরিকল্পনা, টেস্ট, রিভিউ—একটি ধারাবাহিক workflow-তে।',
+    'Discover ECC, the open-source toolkit for Claude Code, with reusable agents, skills, hooks, and workflows for planning, testing, review, and shipping.',
+  keywords: [
+    'Claude Code toolkit',
+    'AI coding agent toolkit',
+    'coding agents',
+    'engineering workflows',
+    'Claude Code skills',
+    'Claude Code agents',
+    'এআই কোডিং টুলকিট',
+    'Claude Code টুলকিট',
+  ],
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    title: 'ECC — Engineering Toolkit for Claude Code',
+    description:
+      'A bilingual, open-source engineering toolkit for Claude Code: reusable agents, skills, hooks, and workflows.',
+    url: '/',
+    siteName: 'Everything Claude Code',
+    locale: 'bn_BD',
+    alternateLocale: ['en_US'],
+    images: [
+      {
+        url: '/opengraph-image',
+        width: 1200,
+        height: 630,
+        alt: 'ECC — Bengali and English engineering workflows for Claude Code',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'ECC — AI Coding Toolkit for Claude Code',
+    description:
+      'Plan, test, review, and ship with reusable coding agents and engineering workflows.',
+    images: ['/opengraph-image'],
+  },
 }
 
 export default function RootLayout({
