@@ -10,6 +10,7 @@ const notoSansBengali = Noto_Sans_Bengali({
 })
 
 export const metadata: Metadata = {
+  manifest: '/manifest.json',
   metadataBase: new URL('https://ecc.tools'),
   title: 'ECC — AI Coding Toolkit for Claude Code',
   description:

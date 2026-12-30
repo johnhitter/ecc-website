@@ -1,0 +1,9 @@
+{
+  "name": "ECC Web Tool",
+  "short_name": "ECC",
+  "description": "Everything Claude Code — Web Tool & Workflow Hub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
