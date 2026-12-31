@@ -486,7 +486,7 @@ jobs:
       # tests/skills/rails-security.test.js asserts its document claims without Ruby and
       # skips only the Active Storage cases, so this lane is what executes them.
       - name: Setup Ruby
-        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           ruby-version: '3.3'
           bundler-cache: true
